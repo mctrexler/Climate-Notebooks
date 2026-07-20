@@ -1,0 +1,33 @@
+[build]
+  publish = "."
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+
+[[redirects]]
+  from = "/climate-intelligence-business-packs"
+  to = "/business-packs.html"
+  status = 301
+
+[[redirects]]
+  from = "/downloadable-climate-knowledge-packs"
+  to = "/downloadable-packs.html"
+  status = 301
+
+[[redirects]]
+  from = "/climate-library-packs"
+  to = "/library-packs.html"
+  status = 301
+
+[[redirects]]
+  from = "/about-the-climatographers"
+  to = "/about.html"
+  status = 301
+
+[[redirects]]
+  from = "/terms-and-conditions"
+  to = "/terms.html"
+  status = 301
