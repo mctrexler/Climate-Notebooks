@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Terms | Your Climate Toolbox</title>
+<link rel="canonical" href="https://yourclimatetoolbox.com/terms/">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="brand">Your Climate<span class="accent">Toolbox</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" id="navToggle">Menu</button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html#audiences">Who It's For</a></li>
+      <li><a href="index.html#tools">What's Inside</a></li>
+      <li><a href="index.html#how-it-works">How It Works</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow">Legal</p>
+      <h1>Terms</h1>
+    </div>
+  </section>
+  <section>
+    <div class="container prose">
+      <p><em>This page is a placeholder. Please drop in your finalized Terms copy here before launch, or flag it to us if you'd like help drafting it.</em></p>
+      <p>Questions can be sent to <a href="mailto:info@climatographer.com">info@climatographer.com</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-bottom" style="border-top:none; padding-top:0;">
+      <span>&copy; 2026 The Climatographers. All rights reserved.</span>
+      <a href="index.html">Back to home</a>
+    </div>
+  </div>
+</footer>
+<script>
+  const toggle = document.getElementById('navToggle');
+  const links = document.getElementById('nav-links');
+  toggle.addEventListener('click', () => {
+    const open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+</body>
+</html>
