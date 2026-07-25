@@ -7,10 +7,21 @@
     X-Frame-Options = "DENY"
     X-Content-Type-Options = "nosniff"
 
+# Business Suite moved wholesale to climatographer.com. Both the old page's
+# original URL and its most recent filename now send visitors there instead
+# of to a retired local page. force = true so this wins even if
+# business-packs.html still exists in the deploy.
 [[redirects]]
   from = "/climate-intelligence-business-packs"
-  to = "/business-packs.html"
+  to = "https://climatographer.com/circle.html"
   status = 301
+  force = true
+
+[[redirects]]
+  from = "/business-packs.html"
+  to = "https://climatographer.com/circle.html"
+  status = 301
+  force = true
 
 [[redirects]]
   from = "/downloadable-climate-knowledge-packs"
